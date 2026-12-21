@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T01:21:13+0000",
+  "updated_at": "2026-12-21T07:40:45+0000",
   "source": "open-meteo",
   "points": [
     {
@@ -8,11 +8,11 @@
       "lat": 37.7558,
       "lon": -122.4946,
       "fog_score": 0.0,
-      "visibility_m": 25300.0,
-      "cloud_cover": 100,
-      "humidity": 66,
-      "temperature": 11.8,
-      "dew_point": 5.7
+      "visibility_m": 24700.0,
+      "cloud_cover": 88,
+      "humidity": 68,
+      "temperature": 9.2,
+      "dew_point": 3.6
     },
     {
       "id": "inner_sunset",
@@ -20,11 +20,11 @@
       "lat": 37.76,
       "lon": -122.4686,
       "fog_score": 0.0,
-      "visibility_m": 25300.0,
-      "cloud_cover": 100,
-      "humidity": 66,
-      "temperature": 11.6,
-      "dew_point": 5.5
+      "visibility_m": 24700.0,
+      "cloud_cover": 88,
+      "humidity": 68,
+      "temperature": 9.0,
+      "dew_point": 3.4
     },
     {
       "id": "outer_richmond",
@@ -32,11 +32,11 @@
       "lat": 37.777,
       "lon": -122.4953,
       "fog_score": 0.0,
-      "visibility_m": 26300.0,
-      "cloud_cover": 100,
+      "visibility_m": 21300.0,
+      "cloud_cover": 91,
       "humidity": 65,
-      "temperature": 12.1,
-      "dew_point": 5.7
+      "temperature": 9.6,
+      "dew_point": 3.3
     },
     {
       "id": "inner_richmond",
@@ -44,11 +44,11 @@
       "lat": 37.78,
       "lon": -122.4644,
       "fog_score": 0.0,
-      "visibility_m": 25300.0,
-      "cloud_cover": 100,
+      "visibility_m": 24900.0,
+      "cloud_cover": 86,
       "humidity": 65,
-      "temperature": 11.9,
-      "dew_point": 5.6
+      "temperature": 9.4,
+      "dew_point": 3.1
     },
     {
       "id": "ocean_beach",
@@ -56,11 +56,11 @@
       "lat": 37.7594,
       "lon": -122.5107,
       "fog_score": 0.0,
-      "visibility_m": 26300.0,
-      "cloud_cover": 100,
+      "visibility_m": 21300.0,
+      "cloud_cover": 91,
       "humidity": 65,
-      "temperature": 12.5,
-      "dew_point": 6.1
+      "temperature": 10.0,
+      "dew_point": 3.7
     },
     {
       "id": "lands_end",
@@ -68,11 +68,11 @@
       "lat": 37.7836,
       "lon": -122.5057,
       "fog_score": 0.0,
-      "visibility_m": 26300.0,
-      "cloud_cover": 100,
+      "visibility_m": 21300.0,
+      "cloud_cover": 91,
       "humidity": 65,
-      "temperature": 12.0,
-      "dew_point": 5.6
+      "temperature": 9.5,
+      "dew_point": 3.2
     },
     {
       "id": "golden_gate_park",
@@ -80,11 +80,11 @@
       "lat": 37.7694,
       "lon": -122.4862,
       "fog_score": 0.0,
-      "visibility_m": 26300.0,
-      "cloud_cover": 100,
+      "visibility_m": 21300.0,
+      "cloud_cover": 91,
       "humidity": 65,
-      "temperature": 12.1,
-      "dew_point": 5.7
+      "temperature": 9.6,
+      "dew_point": 3.3
     },
     {
       "id": "presidio",
@@ -92,11 +92,11 @@
       "lat": 37.7989,
       "lon": -122.4662,
       "fog_score": 0.0,
-      "visibility_m": 25300.0,
-      "cloud_cover": 100,
+      "visibility_m": 24900.0,
+      "cloud_cover": 86,
       "humidity": 65,
-      "temperature": 12.0,
-      "dew_point": 5.6
+      "temperature": 9.5,
+      "dew_point": 3.2
     },
     {
       "id": "marina",
@@ -104,11 +104,11 @@
       "lat": 37.803,
       "lon": -122.4368,
       "fog_score": 0.0,
-      "visibility_m": 24700.0,
-      "cloud_cover": 100,
-      "humidity": 67,
-      "temperature": 11.8,
-      "dew_point": 5.9
+      "visibility_m": 24600.0,
+      "cloud_cover": 79,
+      "humidity": 65,
+      "temperature": 9.0,
+      "dew_point": 2.8
     },
     {
       "id": "twin_peaks",
@@ -116,11 +116,11 @@
       "lat": 37.7544,
       "lon": -122.4477,
       "fog_score": 0.0,
-      "visibility_m": 24000.0,
-      "cloud_cover": 100,
-      "humidity": 69,
-      "temperature": 10.2,
-      "dew_point": 4.8
+      "visibility_m": 22900.0,
+      "cloud_cover": 87,
+      "humidity": 71,
+      "temperature": 7.3,
+      "dew_point": 2.4
     },
     {
       "id": "haight",
@@ -128,11 +128,11 @@
       "lat": 37.77,
       "lon": -122.4469,
       "fog_score": 0.0,
-      "visibility_m": 25300.0,
-      "cloud_cover": 100,
+      "visibility_m": 24900.0,
+      "cloud_cover": 86,
       "humidity": 65,
-      "temperature": 11.8,
-      "dew_point": 5.4
+      "temperature": 9.2,
+      "dew_point": 3.0
     },
     {
       "id": "castro",
@@ -140,11 +140,11 @@
       "lat": 37.7609,
       "lon": -122.435,
       "fog_score": 0.0,
-      "visibility_m": 24000.0,
-      "cloud_cover": 100,
-      "humidity": 69,
-      "temperature": 11.4,
-      "dew_point": 6.0
+      "visibility_m": 22900.0,
+      "cloud_cover": 87,
+      "humidity": 71,
+      "temperature": 8.6,
+      "dew_point": 3.6
     },
     {
       "id": "noe_valley",
@@ -152,11 +152,11 @@
       "lat": 37.7502,
       "lon": -122.4337,
       "fog_score": 0.0,
-      "visibility_m": 24000.0,
-      "cloud_cover": 100,
-      "humidity": 69,
-      "temperature": 11.3,
-      "dew_point": 5.8
+      "visibility_m": 22900.0,
+      "cloud_cover": 87,
+      "humidity": 71,
+      "temperature": 8.5,
+      "dew_point": 3.5
     },
     {
       "id": "mission",
@@ -164,11 +164,11 @@
       "lat": 37.7599,
       "lon": -122.4148,
       "fog_score": 0.0,
-      "visibility_m": 24200.0,
-      "cloud_cover": 100,
+      "visibility_m": 23700.0,
+      "cloud_cover": 78,
       "humidity": 68,
-      "temperature": 11.7,
-      "dew_point": 5.9
+      "temperature": 8.6,
+      "dew_point": 3.0
     },
     {
       "id": "glen_park",
@@ -176,11 +176,23 @@
       "lat": 37.7338,
       "lon": -122.4337,
       "fog_score": 0.0,
-      "visibility_m": 23800.0,
-      "cloud_cover": 100,
-      "humidity": 69,
-      "temperature": 11.3,
-      "dew_point": 5.8
+      "visibility_m": 22500.0,
+      "cloud_cover": 88,
+      "humidity": 72,
+      "temperature": 8.1,
+      "dew_point": 3.4
+    },
+    {
+      "id": "bernal_heights",
+      "name": "Bernal Heights",
+      "lat": 37.739,
+      "lon": -122.4159,
+      "fog_score": 0.0,
+      "visibility_m": 24500.0,
+      "cloud_cover": 74,
+      "humidity": 71,
+      "temperature": 7.9,
+      "dew_point": 2.9
     },
     {
       "id": "potrero_hill",
@@ -188,11 +200,11 @@
       "lat": 37.7576,
       "lon": -122.4007,
       "fog_score": 0.0,
-      "visibility_m": 24200.0,
-      "cloud_cover": 100,
+      "visibility_m": 23700.0,
+      "cloud_cover": 78,
       "humidity": 68,
-      "temperature": 11.2,
-      "dew_point": 5.5
+      "temperature": 8.1,
+      "dew_point": 2.6
     },
     {
       "id": "soma",
@@ -200,11 +212,11 @@
       "lat": 37.7785,
       "lon": -122.4056,
       "fog_score": 0.0,
-      "visibility_m": 24200.0,
-      "cloud_cover": 100,
+      "visibility_m": 23700.0,
+      "cloud_cover": 78,
       "humidity": 68,
-      "temperature": 11.7,
-      "dew_point": 6.0
+      "temperature": 8.6,
+      "dew_point": 3.0
     },
     {
       "id": "financial",
@@ -212,11 +224,11 @@
       "lat": 37.7946,
       "lon": -122.3999,
       "fog_score": 0.0,
-      "visibility_m": 24700.0,
-      "cloud_cover": 100,
-      "humidity": 67,
-      "temperature": 11.8,
-      "dew_point": 5.9
+      "visibility_m": 24600.0,
+      "cloud_cover": 79,
+      "humidity": 65,
+      "temperature": 9.0,
+      "dew_point": 2.8
     },
     {
       "id": "north_beach",
@@ -224,11 +236,11 @@
       "lat": 37.806,
       "lon": -122.4103,
       "fog_score": 0.0,
-      "visibility_m": 24700.0,
-      "cloud_cover": 100,
-      "humidity": 67,
-      "temperature": 11.8,
-      "dew_point": 5.9
+      "visibility_m": 24600.0,
+      "cloud_cover": 79,
+      "humidity": 65,
+      "temperature": 9.0,
+      "dew_point": 2.8
     },
     {
       "id": "bayview",
@@ -236,11 +248,11 @@
       "lat": 37.7299,
       "lon": -122.389,
       "fog_score": 0.0,
-      "visibility_m": 23700.0,
-      "cloud_cover": 100,
-      "humidity": 68,
-      "temperature": 11.6,
-      "dew_point": 5.9
+      "visibility_m": 24500.0,
+      "cloud_cover": 74,
+      "humidity": 71,
+      "temperature": 8.2,
+      "dew_point": 3.2
     },
     {
       "id": "excelsior",
@@ -248,23 +260,11 @@
       "lat": 37.7244,
       "lon": -122.4244,
       "fog_score": 0.0,
-      "visibility_m": 23800.0,
-      "cloud_cover": 100,
-      "humidity": 69,
-      "temperature": 10.8,
-      "dew_point": 5.4
-    },
-    {
-      "id": "lake_merced",
-      "name": "Lake Merced",
-      "lat": 37.728,
-      "lon": -122.49,
-      "fog_score": 0.0,
-      "visibility_m": 27700.0,
-      "cloud_cover": 100,
-      "humidity": 63,
-      "temperature": 12.5,
-      "dew_point": 5.7
+      "visibility_m": 22500.0,
+      "cloud_cover": 88,
+      "humidity": 72,
+      "temperature": 7.6,
+      "dew_point": 2.9
     }
   ]
 }
